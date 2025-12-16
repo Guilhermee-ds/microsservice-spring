@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="microsservices">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/user.zip!/" />
+      <root url="jar://$PROJECT_DIR$/email.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
